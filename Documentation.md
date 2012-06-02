@@ -5,8 +5,7 @@ The Launch Folder App allows you to jump from Shotgun into the File System. You 
 ![Shotgun](images/show_in_fs.png) 
 </center>
 
-
-
+You can select a single or multiple entries in Shotgun and when you click the menu action a standard file browser will be launched (Explorer on Windows, Finder on Mac etc.)
 
 # Configuration
 
