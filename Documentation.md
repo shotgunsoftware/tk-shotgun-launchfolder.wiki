@@ -14,7 +14,7 @@ You can select a single or multiple entries in Shotgun and when you click the me
 The following parameters can be specified in the configuration for this app:
 
 * **entity_types** is the list of Shotgun entity types where this tank action should be visible on the Actions
-  menu. This is an optional parameter and will default to *Sequence,Shot,Asset,Task* if not specified. 
+  menu. This is an optional parameter and will default to `entity_types: [Sequence,Shot,Asset]`. 
 
 * **deny_permissions** is an optional parameter which lets you limit the visibility of this app. If you for
   example put in `[Artist]` as the value for this parameter, any user belonging to the shotgun permissions 
