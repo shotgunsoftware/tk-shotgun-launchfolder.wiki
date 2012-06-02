@@ -1,3 +1,5 @@
+The Launch Folder App is a Shotgun utility which allows you to jump from Shotgun into the File System.
+
 # How it works
 The Launch Folder App allows you to jump from Shotgun into the File System. You can register it for Shotgun entity types such as Shots, Assets and Sequences. Once activated, it will appear on the Action menu:
 
