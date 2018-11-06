@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+Bug fix and small feature update
+
+*Details:*
+
+- Now synchronizes the path cache prior to attempting to gather the context from path.
+- If the action is run against a `PublishedFile` entity, it will attempt to open the folder and highlight the file. It will not highlight the file if being run on Linux (due to a lack of a consistent file browser), and it will not highlight image sequence file paths, or anything that is a symbolic path.
+
 # v0.1.5
 Renames and support for the new name Sgtk.
 
